@@ -1,0 +1,6 @@
+node_modules/
+coverage/
+package-lock.json
+src/socialfi-contract.mjs
+LICENSE-APACHE
+LICENSE-MIT

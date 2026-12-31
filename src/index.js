@@ -5,8 +5,12 @@ export {
   verifyEvidenceBundle
 } from "./evidence-bundle.js";
 
-export { archiveCheckpointHash, createArchiveCheckpoint, verifyArchiveChain } from "./archive-checkpoint.js";
+export {
+  archiveCheckpointHash,
+  createArchiveCheckpoint,
+  verifyArchiveChain
+} from "./archive-checkpoint.js";
 
-export { createFilecoinStorage } from './storage.js';
+export { createFilecoinStorage } from "./storage.js";
 
-export { createSocialFiEvidenceBundle } from './socialfi.js';
+export { createSocialFiEvidenceBundle } from "./socialfi.js";
