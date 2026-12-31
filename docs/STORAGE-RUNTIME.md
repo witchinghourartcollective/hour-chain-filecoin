@@ -14,8 +14,8 @@ budget. The ML-DSA event signer and the Filecoin transaction signer have differe
 responsibilities. Start with Calibration test assets and a capped payment policy.
 
 ```js
-import { createFilecoinStorage } from '../src/index.js';
-const storage = createFilecoinStorage({ synapse, network: 'calibration', copies: 2 });
+import { createFilecoinStorage } from "../src/index.js";
+const storage = createFilecoinStorage({ synapse, network: "calibration", copies: 2 });
 const receipt = await storage.upload(encryptedEvidenceBytes);
 // Save receipt independently before accepting the evidence reference on hOUR Chain.
 const originalEncryptedBytes = await storage.retrieve(receipt);
@@ -73,6 +73,7 @@ Solana is an active major consent workstream under hOUR-Chain ADR-0008, alongsid
 the Cosmos EVM L1, Filecoin archive and existing Base integrations.
 
 Official API references (checked 2026-11-01):
+
 - https://docs.filecoin.cloud/getting-started/
 - https://docs.filecoin.cloud/developer-guides/storage/upload-pipeline/
 - https://github.com/FilOzone/synapse-sdk/blob/master/packages/synapse-sdk/src/synapse.ts

@@ -16,10 +16,10 @@ record. Never archive private seeds, signing keys or access credentials.
 Usage:
 
 ```js
-import { readFile } from 'node:fs/promises';
-import { createArchiveCheckpoint, archiveCheckpointHash } from '../src/index.js';
-const content = await readFile('signed-evidence.json');
-const checkpoint = createArchiveCheckpoint([{ name: 'signed-evidence.json', content }]);
+import { readFile } from "node:fs/promises";
+import { createArchiveCheckpoint, archiveCheckpointHash } from "../src/index.js";
+const content = await readFile("signed-evidence.json");
+const checkpoint = createArchiveCheckpoint([{ name: "signed-evidence.json", content }]);
 const head = archiveCheckpointHash(checkpoint);
 // Persist the original bytes and checkpoint. Pin head independently.
 ```

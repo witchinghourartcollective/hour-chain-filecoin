@@ -1,11 +1,7 @@
 import assert from "node:assert/strict";
 import test from "node:test";
 
-import {
-  createEvidenceBundle,
-  digestManifest,
-  verifyEvidenceBundle
-} from "../src/index.js";
+import { createEvidenceBundle, digestManifest, verifyEvidenceBundle } from "../src/index.js";
 
 const manifest = {
   schemaVersion: "0.1.0",

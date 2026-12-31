@@ -1,5 +1,7 @@
 # Filecoin Open Grant #2182 scope
 
+This file records the milestone scope from [proposal #2182](https://github.com/filecoin-project/devgrants/issues/2182). It is a historical proposal document, not a claim that the milestones were awarded or completed. Current repository status is in the [README](../README.md).
+
 ## Milestone 1 — $8,000
 
 - Evidence-bundle specification and schemas

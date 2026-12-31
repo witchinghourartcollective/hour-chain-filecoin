@@ -10,6 +10,12 @@
   },
   "exports": "./src/index.js",
   "scripts": {
-    "test": "node --test"
+    "test": "node --test",
+    "check": "node scripts/check-syntax.mjs",
+    "format": "prettier --write .",
+    "format:check": "prettier --check ."
+  },
+  "devDependencies": {
+    "prettier": "3.6.2"
   }
 }
